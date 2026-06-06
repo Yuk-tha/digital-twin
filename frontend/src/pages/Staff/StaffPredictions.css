@@ -1,0 +1,45 @@
+.recommendations {
+  padding: 24px;
+}
+
+.recommendations h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.rec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rec-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 12px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 10px;
+  border: 1px solid var(--border-glass);
+}
+
+.rec-icon { font-size: 20px; flex-shrink: 0; }
+
+.rec-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.rec-desc {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.action-needed {
+  font-size: 12px;
+  color: var(--purple-light);
+  font-weight: 500;
+}
